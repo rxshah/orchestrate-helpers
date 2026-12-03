@@ -1,0 +1,20 @@
+{
+  "name": "orchestrate-helpers",
+  "displayName": "Orchestrate helpers",
+  "version": "1.0.0",
+  "description": "Splits a multi-part task into parallel short-lived helpers and merges one result.",
+  "author": {
+    "name": "Rushabh Shah"
+  },
+  "homepage": "https://github.com/rxshah/orchestrate-helpers",
+  "repository": "https://github.com/rxshah/orchestrate-helpers",
+  "license": "MIT",
+  "keywords": [
+    "orchestrate-helpers",
+    "grok-bot",
+    "subagents",
+    "parallel"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}
