@@ -1,5 +1,7 @@
 # Orchestrate helpers
 
+<img src="assets/icon.png" width="128">
+
 Orchestrate helpers is the skill a Grok Bot loads when it owns a multi-part task whose pieces can run independently. It splits the work, runs short-lived background helpers in parallel, merges one result, and logs it to the coordinator.
 
 ## Install
